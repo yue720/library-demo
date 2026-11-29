@@ -181,7 +181,7 @@ public class LibraryDemo {
 enum ReaderType {
 
     /** 学生：借期 30 天，最多 5 本，逾期每天 0.10 元。 */
-    STUDENT("学生", 30, 5, 0.10),
+    STUDENT("学生", 45, 5, 0.10),
 
     /** 教师：借期 60 天，最多 10 本，逾期免罚。 */
     TEACHER("教师", 60, 10, 0.00),
